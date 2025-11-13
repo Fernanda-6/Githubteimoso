@@ -1,0 +1,84 @@
+#customers td,
+#customers th {
+  border: 1px solid #060c41;
+  padding: 8px;
+}
+
+#customers {
+  font-family: Arial, Helvetica, sans-serif;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+#customers thead {
+  padding-top: 12px;
+  padding-bottom: 12px;
+  text-align: left;
+  background-color: #228cb9;
+  color: rgb(255, 255, 255);
+}
+
+#customers tbody>tr:nth-child(even) {
+  background-color: #adcfdd;
+}
+
+#customers tbody>tr:nth-child(odd) {
+  background-color:#fff ;
+}
+
+#customers tbody>tr:hover {
+  background-color: #677381;
+}
+
+#menu {
+  background: hsl(199, 57%, 60%);
+  padding: 20px;
+  width: 97, 5%;
+
+}
+
+#linksprincipais:hover {
+  transform: scale(1.5);
+  box-shadow: 0 5px 15px rgba(213, 228, 255, 0.2);
+  text-decoration-line: underline;
+  text-decoration-style: dashed;
+  text-decoration-color: red;
+  text-decoration-thickness: 2px;
+  color: red;
+}
+
+.IMAGEMPRINCIPAL {
+  align-items: center;
+  width: 1905px;
+  height: 500px;
+}
+
+#menu {
+  background: #0a0a0a;
+  padding: 20px;
+  width: 97, 5%;
+
+}
+
+body {
+  background: linear-gradient(#0d0d0d, #1c1c1c, #3a0f0f, #1a1a40);
+}
+
+#linksprincipais {
+  display: inline-block;
+  padding: 10px 20px;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#linksprincipais:hover {
+  transform: scale(1.5);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  text-decoration-line: underline;
+  text-decoration-style: dashed;
+  text-decoration-color: red;
+  text-decoration-thickness: 2px;
+  color: red;
+}
